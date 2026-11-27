@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GKS-G 2027 Prep — Persiapan Beasiswa Pascasarjana Korea</title>
+<meta name="description" content="Toolkit persiapan Global Korea Scholarship Graduate (GKS-G / GKG) 2027: timeline, cek kelayakan, checklist dokumen, penulisan esai, dan latihan wawancara.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#home">GKS<span>-G</span> 2027 Prep</a>
+    <nav id="nav">
+      <a href="#timeline">Timeline</a>
+      <a href="#eligibility">Kelayakan</a>
+      <a href="#documents">Dokumen</a>
+      <a href="#writing">Esai</a>
+      <a href="#universities">Universitas</a>
+      <a href="#interview">Wawancara</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Global Korea Scholarship — Graduate (S2 &amp; S3)</p>
+    <h1>Siapkan aplikasi GKS-G 2027 <em>dari sekarang.</em></h1>
+    <p class="lead">Beasiswa penuh Pemerintah Korea Selatan (NIIED) untuk S2/S3: biaya kuliah, uang saku bulanan, dan 1 tahun kursus bahasa Korea. Website ini membantumu menyusun jadwal, dokumen, esai, dan latihan wawancara.</p>
+
+    <div class="countdown" aria-live="off">
+      <div><b id="cd-d">--</b><span>hari</span></div>
+      <div><b id="cd-h">--</b><span>jam</span></div>
+      <div><b id="cd-m">--</b><span>menit</span></div>
+      <div><b id="cd-s">--</b><span>detik</span></div>
+    </div>
+    <p class="note">Menuju <strong>estimasi</strong> pembukaan jalur Kedutaan: 12 Feb 2027, 11:00 KST (berdasarkan siklus 2026). Panduan resmi 2027 belum terbit — pantau Study in Korea.</p>
+
+    <div class="progress-card">
+      <div class="row"><span>Kesiapan dokumen kamu</span><strong id="home-progress-text">0%</strong></div>
+      <div class="meter"><i id="home-progress-bar"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap warn">
+  <strong>Penting:</strong> Tanggal 2027 di bawah adalah <em>estimasi</em> dari siklus GKS-G 2026 (panduan terbit 2 Feb 2026; pendaftaran Kedutaan online 12–25 Feb 2026). Selalu cek panduan resmi di
+  <a href="https://www.studyinkorea.go.kr/en/plan/scholarship.do" target="_blank" rel="noopener">studyinkorea.go.kr</a> dan pengumuman Kedutaan Besar Korea di Jakarta.
+</section>
+
+<section id="timeline" class="wrap block">
+  <h2>Timeline &amp; roadmap</h2>
+  <div class="grid2">
+    <div>
+      <h3>Perkiraan jadwal resmi 2027</h3>
+      <ol class="tl">
+        <li><b>Awal Feb 2027</b><span>Panduan GKS-G 2027 terbit (2026: 2 Feb)</span></li>
+        <li><b>Pertengahan–akhir Feb</b><span>Pendaftaran online Jalur Kedutaan (2026: 12–25 Feb, tutup 18:00 KST)</span></li>
+        <li><b>Maret</b><span>Hasil seleksi tahap 1 &amp; wawancara Kedutaan; Jalur Universitas dibuka</span></li>
+        <li><b>April</b><span>Berkas Kedutaan dikirim ke NIIED; seleksi tahap 2</span></li>
+        <li><b>Mei–Juni</b><span>Pengumuman hasil akhir</span></li>
+        <li><b>Akhir Agu 2027</b><span>Keberangkatan; Sep: mulai kursus bahasa Korea 1 tahun</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Roadmap mundur dari sekarang</h3>
+      <ul class="road" id="roadmap"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="eligibility" class="wrap block">
+  <h2>Cek kelayakan cepat</h2>
+  <p class="muted">Syarat berikut diringkas dari siklus sebelumnya. Syarat final ada di panduan 2027.</p>
+  <form id="elig" class="card form">
+    <label>Tanggal lahir
+      <input type="date" id="dob" required>
+    </label>
+    <label>Jenjang yang dituju
+      <select id="level">
+        <option value="master">S2 (Master)</option>
+        <option value="phd">S3 (Doktoral)</option>
+      </select>
+    </label>
+    <label>Status pendidikan sebelumnya
+      <select id="degstatus">
+        <option value="done">Sudah lulus</option>
+        <option value="expected">Akan lulus sebelum 31 Juli 2027</option>
+        <option value="no">Belum / tidak lulus tepat waktu</option>
+      </select>
+    </label>
+    <label>Skala IPK
+      <select id="scale">
+        <option value="4">4.0</option>
+        <option value="4.3">4.3</option>
+        <option value="4.5">4.5</option>
+        <option value="5">5.0</option>
+        <option value="100">100</option>
+      </select>
+    </label>
+    <label>IPK terakhir
+      <input type="number" id="gpa" step="0.01" min="0" required placeholder="mis. 3.45">
+    </label>
+    <label class="chk"><input type="checkbox" id="nokorean" checked> Saya dan orang tua saya bukan warga negara Korea Selatan</label>
+    <button class="btn" type="submit">Periksa</button>
+  </form>
+  <div id="elig-out" class="card result" hidden></div>
+</section>
+
+<section id="documents" class="wrap block">
+  <h2>Checklist dokumen</h2>
+  <p class="muted">Daftar umum berdasarkan panduan GKS-G sebelumnya. Centang untuk menyimpan progres (tersimpan di browser kamu).</p>
+  <div class="meter big"><i id="doc-bar"></i></div>
+  <p><strong id="doc-text">0 / 0</strong> selesai</p>
+  <div id="doclist"></div>
+  <button class="btn ghost" id="doc-reset" type="button">Reset checklist</button>
+</section>
+
+<section id="writing" class="wrap block">
+  <h2>Personal Statement &amp; Study Plan</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Kerangka Personal Statement</h3>
+      <ol class="plain">
+        <li><b>Latar belakang</b> — keluarga, pendidikan, momen yang membentuk minatmu.</li>
+        <li><b>Motivasi</b> — kenapa Korea, kenapa program ini, kenapa sekarang.</li>
+        <li><b>Pengalaman</b> — riset, kerja, organisasi, dengan hasil yang konkret.</li>
+        <li><b>Kontribusi</b> — rencana setelah lulus dan hubungan Indonesia–Korea.</li>
+      </ol>
+      <h3>Kerangka Study Plan</h3>
+      <ol class="plain">
+        <li><b>Topik &amp; masalah riset</b> — spesifik, bukan sekadar bidang luas.</li>
+        <li><b>Alasan memilih universitas &amp; profesor</b> — sebut lab/penelitian yang nyambung.</li>
+        <li><b>Rencana kuliah</b> — mata kuliah, metode, tahapan tesis/disertasi.</li>
+        <li><b>Rencana karier</b> — kontribusi nyata setelah kembali.</li>
+      </ol>
+      <p class="muted">Gunakan format resmi (Form) dari NIIED dan patuhi batas panjang yang tertera.</p>
+    </div>
+    <div class="card">
+      <h3>Editor draf &amp; penghitung kata</h3>
+      <select id="draft-pick">
+        <option value="ps">Draf Personal Statement</option>
+        <option value="sp">Draf Study Plan</option>
+      </select>
+      <textarea id="draft" rows="14" placeholder="Tulis drafmu di sini. Tersimpan otomatis di browser ini."></textarea>
+      <div class="row"><span><b id="wc">0</b> kata · <b id="cc">0</b> karakter</span><button class="btn ghost" id="draft-copy" type="button">Salin</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="universities" class="wrap block">
+  <h2>Pilihan universitas &amp; jurusan</h2>
+  <p class="muted">Jalur Kedutaan umumnya memungkinkan hingga 3 pilihan universitas. Cek daftar universitas dan bidang studi resmi di panduan 2027. Jalur Universitas hanya untuk satu universitas.</p>
+  <div id="uni"></div>
+  <button class="btn ghost" id="uni-add" type="button">+ Tambah pilihan</button>
+  <h3 style="margin-top:28px">Tips memilih</h3>
+  <ul class="plain">
+    <li>Cari profesor yang risetnya cocok, baca 2–3 publikasi terbarunya.</li>
+    <li>Pastikan jurusanmu ada di daftar resmi universitas peserta GKS-G.</li>
+    <li>Cek syarat tambahan tiap universitas (bahasa, portofolio, kontak profesor).</li>
+    <li>Jangan mendaftar lewat dua jalur sekaligus — bisa menyebabkan diskualifikasi.</li>
+  </ul>
+</section>
+
+<section id="interview" class="wrap block">
+  <h2>Latihan wawancara</h2>
+  <p class="muted">Klik kartu untuk melihat poin jawaban. Latih jawabanmu dengan suara keras.</p>
+  <div class="deck">
+    <div class="flash" id="flash" tabindex="0" role="button" aria-label="Balik kartu">
+      <div class="q" id="fq"></div>
+      <div class="a" id="fa" hidden></div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="fprev" type="button">← Sebelumnya</button>
+      <span id="fcount"></span>
+      <button class="btn ghost" id="fnext" type="button">Berikutnya →</button>
+    </div>
+    <button class="btn" id="fshuffle" type="button">Acak</button>
+  </div>
+</section>
+
+<section id="faq" class="wrap block">
+  <h2>FAQ</h2>
+  <details><summary>Apakah harus bisa bahasa Korea?</summary><p>Umumnya tidak wajib untuk mendaftar. Scholar menjalani 1 tahun kursus bahasa Korea dan harus mencapai level TOPIK yang disyaratkan agar lanjut ke program degree. Cek ketentuan terbaru di panduan 2027.</p></details>
+  <details><summary>Berapa batas usia?</summary><p>Di siklus sebelumnya, di bawah 40 tahun pada tanggal tertentu. Sumber sekunder memperkirakan lahir setelah 1 September 1987 untuk 2027, tetapi angka pasti mengikuti panduan resmi.</p></details>
+  <details><summary>Berapa IPK minimum?</summary><p>Umumnya setara minimal 80% dari skala nilai kamu, atau peringkat 20% teratas. Universitas dapat menerapkan standar tambahan.</p></details>
+  <details><summary>Apa bedanya Jalur Kedutaan dan Universitas?</summary><p>Kedutaan: mendaftar online lewat Study in Korea, seleksi di Kedutaan lalu NIIED, bisa memilih hingga 3 universitas. Universitas: mendaftar langsung ke satu universitas lalu NIIED.</p></details>
+  <details><summary>Apakah dokumen harus dilegalisir?</summary><p>Umumnya dokumen untuk tahap 2 memerlukan apostille atau konfirmasi konsuler, serta terjemahan bila bukan bahasa Inggris/Korea. Mulai urus lebih awal karena memakan waktu.</p></details>
+  <details><summary>Apa saja yang ditanggung?</summary><p>Biaya kuliah, tiket pesawat, uang saku bulanan (sekitar KRW 1,3 juta pada panduan terdahulu), dukungan riset, tunjangan bahasa, dan asuransi. Angka pasti ada di panduan 2027.</p></details>
+</section>
+
+<section class="wrap block links">
+  <h2>Tautan resmi</h2>
+  <ul class="plain">
+    <li><a href="https://www.studyinkorea.go.kr/en/plan/scholarship.do" target="_blank" rel="noopener">Study in Korea — Scholarships (NIIED)</a></li>
+    <li><a href="https://www.studyinkorea.go.kr" target="_blank" rel="noopener">Portal pendaftaran online Study in Korea</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website persiapan tidak resmi, bukan afiliasi NIIED atau Pemerintah Korea. Informasi bersifat panduan umum; rujukan akhir selalu panduan GKS-G 2027 resmi.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
